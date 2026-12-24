@@ -5,7 +5,7 @@ a{color:var(--oliva);text-decoration-color:var(--terracota);text-decoration-thic
 a:hover,a:focus{color:var(--terracota)}
 header{background:var(--areia);border-bottom:3px solid var(--terracota);padding:18px 20px 14px;text-align:center}
 .brand{display:inline-flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none}
-img.logo{height:150px;width:auto;display:block}
+img.logo{height:175px;width:auto;display:block;margin-top:-40px}
 .brand-name{font-family:Cinzel,Georgia,serif;font-size:30px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--oliva);line-height:1.1}
 .brand-sub{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:13px;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--terracota);margin-left:.42em}
 main{max-width:760px;margin:auto;padding:34px 22px 72px}
@@ -41,4 +41,4 @@ th{background:var(--oliva);color:var(--areia)}
 .card a:hover{color:var(--terracota)}
 footer{background:var(--oliva-escuro);color:var(--areia);padding:34px 22px;text-align:center;font-size:15px;line-height:1.75}
 footer a{color:var(--areia);text-decoration-color:var(--terracota)}
-@media(max-width:480px){main{padding:28px 18px 60px}img.logo{height:132px}.rel-card img{width:88px;height:56px}}
+@media(max-width:480px){main{padding:28px 18px 60px}img.logo{height:155px;margin-top:-35px}.rel-card img{width:88px;height:56px}}

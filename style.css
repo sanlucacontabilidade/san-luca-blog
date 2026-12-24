@@ -42,3 +42,16 @@ th{background:var(--oliva);color:var(--areia)}
 footer{background:var(--oliva-escuro);color:var(--areia);padding:34px 22px;text-align:center;font-size:15px;line-height:1.75}
 footer a{color:var(--areia);text-decoration-color:var(--terracota)}
 @media(max-width:480px){main{padding:28px 18px 60px}img.logo{height:155px;margin-top:-35px}.rel-card img{width:88px;height:56px}}
+/* Nota10 Gemini/Neon 24/12/2026 */
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 18px;background:rgba(249,248,246,.96);backdrop-filter:blur(8px);border-bottom:2px solid var(--terracota);text-align:left}
+.topbar .brand{flex-direction:row;align-items:center;gap:10px}
+.topbar img.logo{height:52px;margin:0}
+.topbar .brand-name{font-size:20px}
+.wa-top{background:#1B3B2B;color:#F9F8F6!important;text-decoration:none;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:15px;padding:11px 18px;border-radius:999px}
+.dek{font-size:19px;line-height:1.55;color:#44484E;margin:-8px 0 22px}
+.cover-wrap{margin:0 0 24px}
+.cover{aspect-ratio:16/9;object-fit:cover;border-radius:20px;box-shadow:0 14px 34px rgba(27,59,43,.20)}
+.answer p{font-size:17.5px}
+.card-cover{aspect-ratio:16/9;object-fit:cover}
+.rel-card img{width:112px;height:72px}
+@media(max-width:480px){h1{font-size:32px}.dek{font-size:17.5px}main{padding-top:24px}}
